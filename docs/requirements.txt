@@ -30,7 +30,7 @@ decorator==5.2.1
     # via ipython
 detect-secrets==1.5.0
     # via fake-py (pyproject.toml)
-django==6.0.8
+django==6.0.11
     # via fake-py (pyproject.toml)
 doc8==2.0.0
     # via fake-py (pyproject.toml)
